@@ -45874,5 +45874,74 @@
       "Walter Trout"
     ],
     "durationSeconds": 4449
+  },
+  {
+    "id": "VYuPKMxIB28",
+    "type": "concert",
+    "artist": "Johnny Hiland",
+    "title": "Johnny Hiland Band LIVE at Musicians Institute | MI Vault Performance (2008)",
+    "year": 2008,
+    "genre": "Country",
+    "musicians": [
+      "Johnny Hiland"
+    ],
+    "durationSeconds": 4349
+  },
+  {
+    "id": "6rVHKlF8y0E",
+    "type": "concert",
+    "artist": "Danny Gatton",
+    "title": "Danny Gatton - ACL - Full Show - HQ",
+    "year": 0,
+    "genre": "Blues",
+    "musicians": [
+      "Danny Gatton"
+    ],
+    "durationSeconds": 1645,
+    "notes": "television broadcast"
+  },
+  {
+    "id": "4fHOHfjFYBM",
+    "type": "concert",
+    "artist": "Vince Gill, Danny Gatton & Albert Lee",
+    "title": "Vince Gill - Danny Gatton - Albert Lee - American Music Shop (1993) Full Show",
+    "year": 1993,
+    "genre": "Country",
+    "musicians": [
+      "Vince Gill",
+      "Danny Gatton",
+      "Albert Lee"
+    ],
+    "durationSeconds": 2622,
+    "notes": "television broadcast"
+  },
+  {
+    "id": "RJ-cOMTadUY",
+    "type": "concert",
+    "artist": "Brian Setzer Orchestra",
+    "title": "BRIAN SETZER ORCHESTRA : New York City 1998",
+    "year": 1998,
+    "genre": "Rockabilly",
+    "musicians": [
+      "Brian Setzer"
+    ],
+    "durationSeconds": 1646,
+    "notes": "Sessions at West 54th television broadcast"
+  },
+  {
+    "id": "PZeBpaJ0JjY",
+    "type": "concert",
+    "artist": "Night Ranger",
+    "title": "Night Ranger - Live in Japan (MTV Concert)",
+    "year": 1983,
+    "genre": "Classic Rock",
+    "musicians": [
+      "Jack Blades",
+      "Brad Gillis",
+      "Jeff Watson",
+      "Kelly Keagy"
+    ],
+    "durationSeconds": 3552,
+    "notes": "television broadcast"
   }
 ]
